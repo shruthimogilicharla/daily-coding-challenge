@@ -3,7 +3,6 @@ int main()
 {
     int a[100], n, key, low = 0, high, mid, i;
     scanf("%d", &n);
-
     for(i = 0; i < n; i++)
         scanf("%d", &a[i]);
 
