@@ -18,7 +18,6 @@ int main()
             if(a[j]<a[min])
                 min=j;
         }
-
         int t=a[i];
         a[i]=a[min];
         a[min]=t;
