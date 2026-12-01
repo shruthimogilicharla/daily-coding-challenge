@@ -13,7 +13,6 @@ int main()
             a[j + 1] = a[j];
             j--;
         }
-
         a[j + 1] = key;
     }
 
