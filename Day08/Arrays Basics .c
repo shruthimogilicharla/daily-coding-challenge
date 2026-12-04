@@ -3,7 +3,6 @@ int main(){
     int n, i, sum = 0, max, min;
     printf("Enter size of array: ");
     scanf("%d", &n);
-
     int a[n];
     printf("Enter elements:\n");
     for (i = 0; i < n; i++)
