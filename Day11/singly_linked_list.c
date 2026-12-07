@@ -12,6 +12,7 @@ void insert(int x) {
     newNode->next = head;
     head = newNode;
 }
+
 void display() {
     struct Node *temp = head;
     printf("Linked List: ");
