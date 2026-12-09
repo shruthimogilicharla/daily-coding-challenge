@@ -14,7 +14,6 @@ void insert(int x) {
 
     if (head != NULL)
         head->prev = newNode;
-
     head = newNode;
 }
 
