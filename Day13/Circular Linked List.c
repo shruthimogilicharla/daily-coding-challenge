@@ -35,7 +35,6 @@ void display() {
 
     printf("\n");
 }
-
 int main() {
     insert(10);
     insert(20);
