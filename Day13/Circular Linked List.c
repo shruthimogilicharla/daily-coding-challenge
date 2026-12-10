@@ -9,7 +9,6 @@ struct Node *head = NULL;
 void insert(int x) {
     struct Node *newNode = (struct Node *)malloc(sizeof(struct Node));
     newNode->data = x;
-
     if (head == NULL) {
         head = newNode;
         newNode->next = head;
