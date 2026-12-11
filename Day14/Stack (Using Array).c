@@ -15,7 +15,6 @@ void pop() {
     else
         printf("Popped: %d\n", stack[top--]);
 }
-
 void peek() {
     if (top == -1)
         printf("Stack is Empty\n");
