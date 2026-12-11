@@ -33,7 +33,6 @@ void display() {
         printf("%d ", stack[i]);
     printf("\n");
 }
-
 int main() {
     push(10);
     push(20);
