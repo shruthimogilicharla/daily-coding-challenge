@@ -36,7 +36,6 @@ void display() {
 
 int main() {
     int choice, value;
-
     while (1) {
         printf("\n1.Enqueue\n2.Dequeue\n3.Display\n4.Exit\n");
         printf("Enter choice: ");
