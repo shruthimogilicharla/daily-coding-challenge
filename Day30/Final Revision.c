@@ -10,7 +10,6 @@ int main() {
             break;
         }
     }
-
     if (found)
         printf("Linear Search: Element found at index %d\n", i);
     else
