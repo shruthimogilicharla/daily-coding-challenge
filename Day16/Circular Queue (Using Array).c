@@ -11,7 +11,6 @@ void enqueue(int value) {
         front = rear = 0;
     else
         rear = (rear + 1) % MAX;
-
     cq[rear] = value;
 }
 void dequeue() {
