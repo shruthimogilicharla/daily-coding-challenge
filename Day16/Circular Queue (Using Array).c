@@ -14,7 +14,6 @@ void enqueue(int value) {
 
     cq[rear] = value;
 }
-
 void dequeue() {
     if (front == -1) {
         printf("Queue Underflow\n");
