@@ -28,7 +28,6 @@ void insertRear(int value) {
         deque[rear] = value;
     }
 }
-
 void deleteFront() {
     if (front == -1)
         printf("Deque Underflow\n");
