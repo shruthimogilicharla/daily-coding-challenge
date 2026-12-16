@@ -16,7 +16,6 @@ void insertFront(int value) {
         deque[front] = value;
     }
 }
-
 void insertRear(int value) {
     if ((front == 0 && rear == MAX - 1) || (front == rear + 1))
         printf("Deque Overflow\n");
