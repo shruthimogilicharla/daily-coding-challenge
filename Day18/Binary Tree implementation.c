@@ -14,7 +14,6 @@ struct Node *createNode(int value)
     newNode->right = NULL;
     return newNode;
 }
-
 struct Node *search(struct Node *root, int key)
 {
     if (root == NULL)
