@@ -28,7 +28,6 @@ struct Node *search(struct Node *root, int key)
 
     return search(root->right, key);
 }
-
 void preorder(struct Node *root)
 {
     if (root != NULL)
