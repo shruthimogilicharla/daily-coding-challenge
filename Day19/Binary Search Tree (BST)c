@@ -213,7 +213,6 @@ int main()
             printf("Maximum = %d\n", temp->data);
             break;
         }
-
         case 9:
             printf("Total Nodes = %d\n", countNodes(root));
             break;
