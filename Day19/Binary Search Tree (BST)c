@@ -5,7 +5,6 @@ struct Node
     int data;
     struct Node *left, *right;
 };
-
 struct Node *createNode(int value)
 {
     struct Node *newNode = (struct Node *)malloc(sizeof(struct Node));
@@ -13,7 +12,6 @@ struct Node *createNode(int value)
     newNode->left = newNode->right = NULL;
     return newNode;
 }
-
 struct Node *insert(struct Node *root, int value)
 {
     if (root == NULL)
@@ -44,7 +42,6 @@ struct Node *findMin(struct Node *root)
         root = root->left;
     return root;
 }
-
 struct Node *deleteNode(struct Node *root, int key)
 {
     if (root == NULL)
