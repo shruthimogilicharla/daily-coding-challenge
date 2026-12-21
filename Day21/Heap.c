@@ -4,7 +4,6 @@ void heapify(int a[], int n, int i)
     int largest = i;
     int l = 2 * i + 1;
     int r = 2 * i + 2;
-
     if (l < n && a[l] > a[largest])
         largest = l;
 
