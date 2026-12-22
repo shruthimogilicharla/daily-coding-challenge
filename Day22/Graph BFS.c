@@ -1,5 +1,4 @@
 #include <stdio.h>
-
 int graph[10][10], visited[10], queue[10];
 int front = 0, rear = -1;
 
