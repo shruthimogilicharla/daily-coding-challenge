@@ -1,6 +1,5 @@
 #include <stdio.h>
 int graph[10][10], visited[10], n;
-
 void dfs(int v)
 {
     visited[v] = 1;
