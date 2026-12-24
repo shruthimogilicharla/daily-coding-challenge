@@ -6,7 +6,6 @@ int main() {
         scanf("%d", &a[i]);
         freq[a[i]]++;
     }
-
     for(int i = 0; i <= 100; i++) {
         if(freq[i] > 0)
             printf("%d -> %d\n", i, freq[i]);
