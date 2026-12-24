@@ -1,5 +1,4 @@
 #include <stdio.h>
-
 int main() {
     int n, a[100], freq[101] = {0};
 
