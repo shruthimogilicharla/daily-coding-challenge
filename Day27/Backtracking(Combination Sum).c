@@ -9,7 +9,6 @@ void combinationSum(int arr[], int n, int target,
         printf("]\n");
         return;
     }
-
     if (target < 0 || index == n) {
         return;
     }
