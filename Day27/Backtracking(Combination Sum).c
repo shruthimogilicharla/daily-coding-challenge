@@ -16,7 +16,6 @@ void combinationSum(int arr[], int n, int target,
     result[size] = arr[index];
     combinationSum(arr, n, target - arr[index],
                    index, result, size + 1);
-
     // Don't take current element
     combinationSum(arr, n, target,
                    index + 1, result, size);
