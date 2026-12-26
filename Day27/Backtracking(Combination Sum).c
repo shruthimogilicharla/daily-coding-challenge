@@ -1,5 +1,4 @@
 #include <stdio.h>
-
 void combinationSum(int arr[], int n, int target,
                     int index, int result[], int size) {
 
