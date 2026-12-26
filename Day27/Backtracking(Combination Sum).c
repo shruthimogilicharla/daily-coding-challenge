@@ -1,7 +1,6 @@
 #include <stdio.h>
 void combinationSum(int arr[], int n, int target,
                     int index, int result[], int size) {
-
     if (target == 0) {
         printf("[ ");
         for (int i = 0; i < size; i++) {
