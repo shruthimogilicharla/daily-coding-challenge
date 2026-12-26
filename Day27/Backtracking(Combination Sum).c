@@ -12,7 +12,6 @@ void combinationSum(int arr[], int n, int target,
     if (target < 0 || index == n) {
         return;
     }
-
     // Take current element
     result[size] = arr[index];
     combinationSum(arr, n, target - arr[index],
