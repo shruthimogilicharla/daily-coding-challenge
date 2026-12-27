@@ -1,7 +1,6 @@
 #include <stdio.h>
 int main() {
     int n, dp[100];
-
     scanf("%d", &n);
 
     dp[0] = 0;
