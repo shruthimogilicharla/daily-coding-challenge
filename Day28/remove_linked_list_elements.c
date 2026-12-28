@@ -22,6 +22,5 @@ struct Node* removeElements(struct Node* head, int val) {
             current = current->next;
         }
     }
-
     return head;
 }
