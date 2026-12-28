@@ -10,7 +10,6 @@ struct Node* removeElements(struct Node* head, int val) {
         head = head->next;
         free(temp);
     }
-
     struct Node* current = head;
 
     while (current != NULL && current->next != NULL) {
