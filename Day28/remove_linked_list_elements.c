@@ -4,7 +4,6 @@ struct Node {
     int val;
     struct Node* next;
 };
-
 struct Node* removeElements(struct Node* head, int val) {
     while (head != NULL && head->val == val) {
         struct Node* temp = head;
