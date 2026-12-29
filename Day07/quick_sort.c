@@ -13,7 +13,6 @@ void quick(int a[], int low, int high)
                 i++;
             while (a[j] > pivot)
                 j--;
-
             if (i < j)
             {
                 temp = a[i];
