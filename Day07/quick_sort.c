@@ -20,7 +20,6 @@ void quick(int a[], int low, int high)
                 a[j] = temp;
             }
         }
-
         a[low] = a[j];
         a[j] = pivot;
 
