@@ -27,7 +27,6 @@ void quick(int a[], int low, int high)
         quick(a, j + 1, high);
     }
 }
-
 int main()
 {
     int n, i;
