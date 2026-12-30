@@ -8,7 +8,6 @@ int main() {
         str2[i] = str1[i];
         i++;
     }
-
     str2[i] = '\0';
 
     printf("Copied String = %s\n", str2);
