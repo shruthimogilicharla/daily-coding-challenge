@@ -2,7 +2,6 @@
 int main() {
     char str1[100], str2[100];
     int i = 0;
-
     printf("Enter a string: ");
     scanf("%s", str1);
 
