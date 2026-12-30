@@ -9,7 +9,6 @@ int main() {
         i++;
     }
     str2[i] = '\0';
-
     printf("Copied String = %s\n", str2);
 
     return 0;
