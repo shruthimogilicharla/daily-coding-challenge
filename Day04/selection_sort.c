@@ -11,6 +11,7 @@ int main()
         int min=i;
         for(int j=i+1;j<n;j++)
         {
+            
             if(a[j]<a[min])
                 min=j;
         }
