@@ -18,7 +18,6 @@ int main()
         a[i]=a[min];
         a[min]=t;
     }
-
     for(int i=0;i<n;i++)
         printf("%d ",a[i]);
     return 0;
