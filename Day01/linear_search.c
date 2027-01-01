@@ -11,6 +11,7 @@ int main()
         if(a[i]==key) {
             printf("Found at position %d", i+1);
             return 0;
+            
         }
     }
 
